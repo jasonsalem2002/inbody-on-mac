@@ -1,0 +1,6 @@
+LIBRARY msjetoledb40.dll
+EXPORTS
+DllCanUnloadNow=msjetoledb40_orig.DllCanUnloadNow @1 PRIVATE
+DllGetClassObject=msjetoledb40_orig.DllGetClassObject @2 PRIVATE
+DllRegisterServer=msjetoledb40_orig.DllRegisterServer @4 PRIVATE
+DllUnregisterServer=msjetoledb40_orig.DllUnregisterServer @5 PRIVATE

@@ -1,0 +1,82 @@
+# This repo holds only our own scripts, source and documentation.
+# Never commit InBody, Microsoft or Wine files, client data, logs or keys.
+
+# Windows / macOS binaries
+*.exe
+*.dll
+*.sys
+*.ocx
+*.msi
+*.com
+*.o
+*.obj
+*.so
+*.dylib
+*.app/
+*.pdb
+
+# Databases, LookinBody settings and client data
+*.mdb
+*.ldb
+*.accdb
+*.mdw
+*.db
+*.sqlite*
+*.csv
+*.xls*
+Settings.xml*
+Settings.dat*
+LookinBody120/
+LookinBody-Data/
+LookinBody-Backups/
+backups/
+
+# Archives, installers, disk images
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.*
+*.tgz
+*.txz
+*.xz
+*.gz
+*.cab
+*.hdr
+*.dmg
+*.pkg
+*.iso
+
+# Logs, dumps, diagnostics reports, print output
+*.log
+*.dmp
+diag-*.txt
+*.ps
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.heic
+
+# Keys and secrets
+*.pem
+*.key
+*.p12
+*.pfx
+*_key
+*_key.pub
+id_rsa*
+id_ed25519*
+.env*
+
+# Build output and local working folders
+/build/
+/downloads/
+/native/
+/bottle/
+wineprefix/
+wswine.bundle/
+*.reg
+__pycache__/
+*.pyc
+.DS_Store
